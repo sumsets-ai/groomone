@@ -2,7 +2,7 @@
    申込フォームができたら ENTRY_URL にURLを入れるだけで、
    エントリーボタンがフォームへのリンクに切り替わります。 */
 const ENTRY_URL = "https://irodorilife22.com/irodori-fes/?fes_form=contest";
-const ENTRY_OPEN = new Date("2026-12-11T00:00:00+09:00"); // この日時になったらボタンが押せるようになる
+const ENTRY_OPEN = new Date("2026-12-11T19:00:00+09:00"); // この日時になったらボタンが押せるようになる
 
 (() => {
   // ---- スマホメニュー ----
